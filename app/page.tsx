@@ -347,10 +347,11 @@ const PAPERS = [
 ]
 
 // Source: output/backtest-results.json, bucket cls_dir:OPPORTUNISTIC:buy
-// (scripts/backtest-universe.ts; alpha = stock return − SPY return, 180 trading-day horizon).
+// (scripts/backtest-universe.ts; alpha = stock return − SPY return, 180 calendar-day horizon).
+// n = 4,696 rows with a complete 180d return (the bucket's raw row count is 4,699).
 const EVIDENCE = [
   { value: '+7.07%', label: 'Mean excess return vs. SPY, 6 months' },
-  { value: '4,699', label: 'Opportunistic buys tested' },
+  { value: '4,696', label: 'Opportunistic buys tested' },
   { value: '2021–2026', label: 'Test period' },
 ]
 

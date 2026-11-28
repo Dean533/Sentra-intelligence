@@ -272,9 +272,11 @@ export default function LoginPage() {
           {/* Stat cards */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
             {[
-              { value: '+18% avg alpha',  label: 'Opportunistic insider trades at 180 days' },
-              { value: '74% hit rate',    label: 'High conviction signals scoring 70+' },
-              { value: '2,800+ trades',   label: 'Backtested across S&P 500, 2015–2026' },
+              // Source: output/backtest-results.json + backtest-universe.csv, opportunistic buys,
+              // 180-calendar-day hold, alpha vs SPY. Keep in sync with EVIDENCE in app/page.tsx.
+              { value: '+7.07% mean alpha', label: 'Opportunistic insider buys vs. SPY at 180 days (median −2.58%)' },
+              { value: '60.7% rose',        label: 'Share of those stocks up after 180 days (46.2% beat SPY)' },
+              { value: '4,696 trades',      label: 'Backtested, 2021–2025 entries. In-sample, no trading costs' },
             ].map(({ value, label }) => (
               <div key={value} style={{
                 background: 'rgba(13,17,23,0.7)',
@@ -295,7 +297,7 @@ export default function LoginPage() {
 
           {/* Research attribution */}
           <p style={{ fontSize: '11px', color: '#2a3a50', margin: 0, lineHeight: 1.5 }}>
-            Powered by Cohen, Malloy &amp; Pomorski (2012)<br />Harvard/MIT research
+            Classification based on Cohen, Malloy &amp; Pomorski (2012)<br />&ldquo;Decoding Inside Information,&rdquo; Journal of Finance
           </p>
 
         </div>
